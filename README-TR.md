@@ -1,20 +1,20 @@
 <a href="README.md">
- <img src="https://img.shields.io/badge/Language-English-blue?style=flat-square&logo=google-translate&logoColor=white" alt="English">
+  <img src="https://img.shields.io/badge/Language-English-blue?style=flat-square&logo=google-translate&logoColor=white" alt="English">
 </a>
 <a href="README-TR.md">
- <img src="https://img.shields.io/badge/Dil-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
+  <img src="https://img.shields.io/badge/Language-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
 </a>
 
   <br />
   <br />
 
 <div align="center">
-  <img src="public/md/logo.png" width="120" height="120" />
+  <img src="public/md/mascot.png" width="120" height="120" />
   <br />
   <br />
 
   <p>
-    Modern, interaktif bir Biolink ve Kişisel Portfolyo Websitesi
+     Sosyal medya hesaplarımı, müzik ve efektlerle sunan kişisel bir bağlantı sayfası.
   </p>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -23,92 +23,81 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
   <p>
+    <a href="#demo">Demo</a> •
+    <a href="#about">Hakkında</a> •
     <a href="#features">Özellikler</a> •
-    <a href="#technologies">Teknolojiler</a> •
-    <a href="#installation">Kurulum</a> •
-    <a href="#license">Lisans</a> •
-    <a href="#gallery">Galeri</a>
+    <a href="#tech">Teknolojiler</a> •
+    <a href="#setup">Kurulum</a> •
+    <a href="#gallery">Galeri</a> •
+    <a href="#license">Lisans</a>
   </p>
 
   <br />
   <br />
 </div>
 
-## 📷 Demo Link
+## <a id="demo"></a> 📷 Demo
 
 - [https://xkintaro.github.io/kintaro-links/](https://xkintaro.github.io/kintaro-links/)
 
-## <a id="about"></a>📋 Hakkında
+## <a id="about"></a> 📋 Hakkında
 
-**Kintaro Links**, sosyal medya varlığınızı şık bir şekilde sergilemek için tasarlanmış kişiselleştirilmiş bir landing page'dir. Dinamik arka plan görselleri, entegre müzik çalar ve atmosferik efektlerle sürükleyici bir deneyim sunar.
+**Kintaro Links**, sosyal medya hesaplarımı tek bir yerde toplayan kişisel bağlantı sayfamdır. Sayfa tıklayarak girilen bir açılış ekranıyla başlar, ardından bulanık bir arka plan görselinin üzerinde müzik çalar ve kar yağışı efekti gösterir.
 
-## <a id="features"></a>✨ Özellikler
+## <a id="features"></a> ✨ Özellikler
 
-### 🎧 Sürükleyici Ses Deneyimi
+- **Tıklayarak giriş**: Sayfa bir giriş ekranıyla açılır ve ekrana tıkladığınızda müzik başlar.
+- **Müzik kontrolleri**: Üzerine gelince açılan bir kaydırıcıyla sesi ayarlayın ya da müziği kapatın.
+- **Kar efekti**: Kar yağışı efektini açın ya da kapatın, her değişiklikte kısa bir mesaj gösterilir.
+- **Sosyal bağlantılar**: Discord, Steam, TikTok, Instagram, Spotify ve GitHub hesaplarıma üzerine gelince hareketlenen bağlantılar.
+- **Otomatik düzen**: Bağlantılar dört veya daha fazlaysa ızgara, daha azsa tek sütun hâlinde gösterilir.
 
-- **Click-to-Enter Overlay**: Müzik çalmayı başlatan sinematik bir giriş deneyimi.
-- **Dinamik Ses Kontrolü**: Hover etkileşimlerine sahip pürüzsüz ses slider'ı.
-- **Sesi Kapat/Aç**: Ses kontrolü için hızlı geçiş.
+## <a id="tech"></a> 🛠️ Teknolojiler
 
-### ❄️ Atmosferik Efektler
+`React` · `Vite` · `CSS` · `React Icons`
 
-- **Kar Yağışı Sistemi**: Görsel havayı zenginleştirmek için açılıp kapatılabilen, yüksek performanslı parçacık kar efekti.
-- **Gerçek Zamanlı Bildirimler**: Efektler açıldığında veya kapatıldığında anlık geri bildirim.
+## <a id="setup"></a> 🚀 Kurulum
 
-### 🔗 Sosyal Medya Hub
+### Gereksinimler
 
-- **Akıllı Link Grid'i**: Link sayısına bağlı olarak grid ve kolon görünümleri arasında otomatik geçiş yapan responsive düzen.
-- **Animasyonlu Etkileşimler**: Tüm sosyal medya ikonları (Discord, Steam, TikTok, Instagram, Spotify, GitHub) için hover efektleri ve geçişler.
+- **Node.js**
 
-### 🎨 Premium Tasarım
+### Adım Adım Kurulum
 
-- **Glassmorphism UI**: Bulanık arka planlar ve şık kart tasarımları ile modern estetik.
-- **Tamamen Responsive**: Masaüstü ve mobil cihazlar için optimize edilmiş.
-- **Dark Mode Estetiği**: Üst düzey görsel çekicilik için tasarlanmış derin, özenle seçilmiş renk paleti.
-
-## 🛠️ Teknolojiler <a id="technologies"></a>
-
-Proje, hız ve geliştirici deneyimine odaklanan modern bir geliştirme yığını kullanmaktadır:
-
-- **React 19**: Dünyanın en popüler UI kütüphanesinin en son özelliklerinden yararlanır.
-- **Vite**: Işık hızında geliştirme için yeni nesil frontend araçları.
-- **React Icons**: Sosyal medya ve UI öğeleri için kapsamlı ikon seti.
-- **Vanilla CSS**: Ağır framework'lerin yükü olmadan özel, optimize edilmiş stil yönetimi.
-
-## 🚀 Kurulum <a id="installation"></a>
-
-Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları takip edebilirsiniz:
-
-1. **Depoyu Klonlayın:**
+1. **Depoyu klonlayın**
 
    ```bash
    git clone https://github.com/xkintaro/kintaro-links.git
    cd kintaro-links
    ```
 
-2. **Bağımlılıkları Yükleyin:**
+2. **Bağımlılıkları yükleyin**
 
    ```bash
    npm install
    ```
 
-3. **Geliştirme Sunucusunu Başlatın:**
+   Windows'ta bunun yerine `install-dependencies.bat` dosyasını çalıştırabilirsiniz.
+
+3. **Geliştirme sunucusunu başlatın**
+
    ```bash
    npm run dev
    ```
-   Tarayıcınızda `http://localhost:5173` adresine giderek projeyi görüntüleyebilirsiniz.
 
-## 📄 Lisans <a id="license"></a>
+   Windows'ta bunun yerine `run.bat` dosyasını çalıştırabilirsiniz.
 
-Bu proje MIT Lisansı altında lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasını inceleyebilirsiniz.
+Uygulamayı şu adreste açın: [http://localhost:5173/kintaro-links/](http://localhost:5173/kintaro-links/).
 
-## 🖼️ Galeri <a id="gallery"></a>
+## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="public/md/20260312085321949.jpg" width="auto" />
+<img src="public/md/20260312085321949.jpg" />
 
-#
+<img src="public/md/20260312085322056.jpg" />
 
-<img src="public/md/20260312085322056.jpg" width="auto" />
+## <a id="license"></a> 📄 Lisans
+
+Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakabilirsiniz.
 
 #
 

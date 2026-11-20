@@ -1,20 +1,20 @@
 <a href="README.md">
- <img src="https://img.shields.io/badge/Language-English-blue?style=flat-square&logo=google-translate&logoColor=white" alt="English">
+  <img src="https://img.shields.io/badge/Language-English-blue?style=flat-square&logo=google-translate&logoColor=white" alt="English">
 </a>
 <a href="README-TR.md">
- <img src="https://img.shields.io/badge/Dil-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
+  <img src="https://img.shields.io/badge/Language-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
 </a>
 
   <br />
   <br />
 
 <div align="center">
-  <img src="public/md/logo.png" width="120" height="120" />
+  <img src="public/md/mascot.png" width="120" height="120" />
   <br />
   <br />
 
   <p>
-    A modern, interactive Biolink and Personal Portfolio Website
+     A personal link page with my social media accounts, music and effects.
   </p>
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -23,92 +23,81 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
   <p>
+    <a href="#demo">Demo</a> •
+    <a href="#about">About</a> •
     <a href="#features">Features</a> •
-    <a href="#technologies">Technologies</a> •
-    <a href="#installation">Installation</a> •
-    <a href="#license">License</a> •
-    <a href="#gallery">Gallery</a>
+    <a href="#tech">Tech</a> •
+    <a href="#setup">Setup</a> •
+    <a href="#gallery">Gallery</a> •
+    <a href="#license">License</a>
   </p>
 
   <br />
   <br />
 </div>
 
-## 📷 Demo Link
+## <a id="demo"></a> 📷 Demo
 
 - [https://xkintaro.github.io/kintaro-links/](https://xkintaro.github.io/kintaro-links/)
 
-## <a id="about"></a>📋 About
+## <a id="about"></a> 📋 About
 
-**Kintaro Links** is a personalized landing page designed to showcase your social media presence in style. It offers an immersive experience with dynamic background visuals, integrated music playback, and atmospheric effects.
+**Kintaro Links** is my personal link page that brings my social media accounts together in one place. The page opens with a click to enter screen, then plays background music over a blurred background image and shows a snowfall effect.
 
-## <a id="features"></a>✨ Features
+## <a id="features"></a> ✨ Features
 
-### 🎧 Immersive Audio Experience
+- **Click to enter**: The page opens with an entry screen, and the music starts when you click it.
+- **Music controls**: Change the volume with a slider that appears on hover, or mute the music.
+- **Snow effect**: Turn the snowfall effect on or off, with a short message on each change.
+- **Social links**: Links to my Discord, Steam, TikTok, Instagram, Spotify and GitHub accounts with hover animations.
+- **Automatic layout**: The links are shown in a grid when there are four or more, and in a single column otherwise.
 
-- **Click-to-Enter Overlay**: A cinematic entry experience that initializes audio playback.
-- **Dynamic Volume Control**: Smooth volume slider with hover interactions.
-- **Mute/Unmute**: Quick toggle for audio control.
+## <a id="tech"></a> 🛠️ Tech
 
-### ❄️ Atmospheric Effects
+`React` · `Vite` · `CSS` · `React Icons`
 
-- **Snowfall System**: A toggleable, high-performance particle snow effect to enhance the visual mood.
-- **Real-time Notifications**: Instant feedback when effects are toggled on or off.
+## <a id="setup"></a> 🚀 Setup
 
-### 🔗 Social Hub
+### Requirements
 
-- **Smart Link Grid**: Responsive layout that automatically switches between grid and column views based on the number of links.
-- **Animated Interactions**: Hover effects and transitions for all social icons (Discord, Steam, TikTok, Instagram, Spotify, GitHub).
+- **Node.js**
 
-### 🎨 Premium Design
+### Step-by-Step Installation
 
-- **Glassmorphism UI**: Modern aesthetic with blurred backgrounds and sleek card designs.
-- **Fully Responsive**: Optimized for desktop and mobile devices.
-- **Dark Mode Aesthetic**: A deep, curated color palette designed for high-end visual appeal.
-
-## 🛠️ Technologies <a id="technologies"></a>
-
-The project utilizes a modern development stack focused on speed and developer experience:
-
-- **React 19**: Leveraging the latest features of the world's most popular UI library.
-- **Vite**: Next-generation frontend tooling for lightning-fast development.
-- **React Icons**: Comprehensive icon set for social and UI elements.
-- **Vanilla CSS**: Custom, optimized styling without the overhead of heavy frameworks.
-
-## 🚀 Installation <a id="installation"></a>
-
-Follow these steps to get the project running locally:
-
-1. **Clone the Repository:**
+1. **Clone the repository**
 
    ```bash
    git clone https://github.com/xkintaro/kintaro-links.git
    cd kintaro-links
    ```
 
-2. **Install Dependencies:**
+2. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-3. **Start the Development Server:**
+   On Windows you can run `install-dependencies.bat` instead.
+
+3. **Start the development server**
+
    ```bash
    npm run dev
    ```
-   You can view the project by navigating to `http://localhost:5173` in your browser.
 
-## 📄 License <a id="license"></a>
+   On Windows you can run `run.bat` instead.
+
+Open the app at [http://localhost:5173/kintaro-links/](http://localhost:5173/kintaro-links/).
+
+## <a id="gallery"></a> 🖼️ Gallery
+
+<img src="public/md/20260312085321949.jpg" />
+
+<img src="public/md/20260312085322056.jpg" />
+
+## <a id="license"></a> 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## 🖼️ Gallery <a id="gallery"></a>
-
-<img src="public/md/20260312085321949.jpg" width="auto" />
-
-#
-
-<img src="public/md/20260312085322056.jpg" width="auto" />
 
 #
 
