@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/md/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -54,7 +54,10 @@
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `Vite` · `CSS` · `React Icons`
+- `React`: user interface
+- `Vite`: development server and build
+- `CSS`: styling
+- `React Icons`: icons
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -91,9 +94,9 @@ Open the app at [http://localhost:5173/kintaro-links/](http://localhost:5173/kin
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="public/md/20260312085321949.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
-<img src="public/md/20260312085322056.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
 ## <a id="license"></a> 📄 License
 
@@ -102,5 +105,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
